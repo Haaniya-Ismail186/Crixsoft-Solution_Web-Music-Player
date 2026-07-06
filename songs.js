@@ -1,0 +1,22 @@
+const songs = [
+  { title: "Lost in the City", artist: "Neon Dreams", src: "https://archive.org/download/78_midnight-the-stars-and-you_ray-noble-and-his-orchestra-al-bowlly_gbia7005828b/01%20-%20Midnight%2C%20the%20Stars%20and%20You.mp3", cover: "https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=300&q=80" },
+  { title: "Midnight Drive", artist: "Tokyo Cyber", src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3", cover: "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=300&q=80" },
+  { title: "Summer Breeze", artist: "Ocean Waves", src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3", cover: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=300&q=80" },
+  { title: "Cyberpunk Pulse", artist: "Grid Runner", src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3", cover: "https://images.unsplash.com/photo-1578632767115-351597cf2477?w=300&q=80" },
+  { title: "Acoustic Sunset", artist: "Luna Eclipse", src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3", cover: "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?w=300&q=80" },
+  { title: "Golden Hour", artist: "Velvet Echoes", src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3", cover: "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=300&q=80" },
+  { title: "Deep Focus", artist: "Lo-Fi Chill", src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3", cover: "https://images.unsplash.com/photo-1487180142328-054b783fc471?w=300&q=80" },
+  { title: "Electric Horizon", artist: "Synth Wave", src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3", cover: "https://images.unsplash.com/photo-1506157786151-b8491531f063?w=300&q=80" },
+  { title: "Retro Future", artist: "Pixel Heart", src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-8.mp3", cover: "https://images.unsplash.com/photo-1518609878373-06d740f60d8b?w=300&q=80" },
+  { title: "Starlight Melody", artist: "Cosmic Dust", src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3", cover: "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=300&q=80" },
+  { title: "Neon Nights", artist: "Retro Shift", src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3", cover: "https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=300&q=80" },
+  { title: "Ocean Echoes", artist: "Deep Blue", src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3", cover: "https://images.unsplash.com/photo-1498038432885-c6f3f1b912ee?w=300&q=80" },
+  { title: "Chill Vibes", artist: "Lazy Afternoon", src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-12.mp3", cover: "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=300&q=80" },
+  { title: "Urban Beat", artist: "Street Pulse", src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-13.mp3", cover: "https://images.unsplash.com/photo-1518911710364-17ec553bde5d?w=300&q=80" },
+  { title: "Mountain Peak", artist: "Alpine Air", src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-14.mp3", cover: "https://images.unsplash.com/photo-1465847899084-d164df4dedc6?w=300&q=80" },
+  { title: "Velvet Groove", artist: "Smooth Jazz Collective", src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-15.mp3", cover: "https://images.unsplash.com/photo-1483412033650-1015ddeb83d1?w=300&q=80" },
+  { title: "Hyperdrive", artist: "Velocity X", src: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-16.mp3", cover: "https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=300&q=80" },
+  { title: "Rainy Cafe", artist: "Coffee Beans", src: "https://archive.org/download/classicmitropoulos/01%20-%20Chopin%20-%20Polonaise%20in%20A-flat%20major%2C%20Op.%2053%20%27Heroic%27.mp3", cover: "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=300&q=80" },
+  { title: "Solar Flares", artist: "Cosmo Kid", src: "https://archive.org/download/Muzak_857/01_Stardust.mp3", cover: "https://images.unsplash.com/photo-1525683879097-8e681c747805?w=300&q=80" },
+  { title: "After Hours", artist: "The Midnight Crew", src: "https://archive.org/download/lp_the-gilded-couch_eleanor-steber/disc1/side1/01.%20Eleanor%20Steber%20-%20The%20Gilded%20Couch.mp3", cover: "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=300&q=80" }
+];

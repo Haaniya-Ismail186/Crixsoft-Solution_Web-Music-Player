@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RetroPulse - Web Music Player</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="player-container">
+    
+    <main class="main-player">
+      <div class="player-header">
+        <span class="badge"><i class="fas fa-headphones"></i> Now Playing</span>
+      </div>
+
+      <div class="cover-wrapper">
+        <div class="loading-spinner" id="loadingSpinner"></div>
+        <img src="https://images.unsplash.com/photo-1614613535308-eb5fbd3d2c17?w=300&q=80" alt="Album Art" id="currentCover" class="cover-art">
+      </div>
+
+      <div class="track-details">
+        <h1 id="currentTitle">Song Title</h1>
+        <p id="currentArtist">Artist Name</p>
+      </div>
+
+      <div class="progress-container" id="progressContainer">
+        <div class="time-stamps">
+          <span id="currentTime">0:00</span>
+          <span id="totalDuration">0:00</span>
+        </div>
+        <div class="slider-wrapper">
+          <input type="range" id="progressBar" min="0" max="100" value="0">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+
+      <div class="playback-controls">
+        <button id="btnShuffle" title="Shuffle (S)" class="btn-secondary"><i class="fas fa-random"></i></button>
+        <button id="btnPrev" title="Previous (Left Arrow)" class="btn-primary"><i class="fas fa-step-backward"></i></button>
+        <button id="btnPlayPause" title="Play/Pause (Space)" class="btn-main"><i class="fas fa-play"></i></button>
+        <button id="btnNext" title="Next (Right Arrow)" class="btn-primary"><i class="fas fa-step-forward"></i></button>
+        <button id="btnRepeat" title="Repeat (R)" class="btn-secondary"><i class="fas fa-redo"></i></button>
+      </div>
+
+      <div class="volume-container">
+        <button id="btnMute" title="Mute/Unmute (M)"><i class="fas fa-volume-up"></i></button>
+        <div class="slider-wrapper volume-slider">
+          <input type="range" id="volumeBar" min="0" max="1" step="0.01" value="0.7">
+          <div class="progress-fill" id="volumeFill" style="width: 70%;"></div>
+        </div>
+      </div>
+    </main>
+
+    <aside class="playlist-sidebar">
+      <div class="sidebar-header">
+        <h2>Your Library</h2>
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" id="searchTrack" placeholder="Search song or artist..." autocomplete="off">
+        </div>
+      </div>
+      <div class="playlist-tracks" id="playlistContainer">
+        </div>
+    </aside>
+
+  </div>
+
+  <audio id="audioEngine" preload="auto"></audio>
+
+  <script src="songs.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
